@@ -209,8 +209,8 @@ Whisper.dll                            (Const-me native library)
 - **ggerganov** - [whisper.cpp](https://github.com/ggerganov/whisper.cpp) (GGML format)
 - **OpenAI** - [Whisper model](https://github.com/openai/whisper) (original model)
 
-**Note**: The copyright of `Whisper.dll` belongs to Const-me. This wrapper is provided for convenience. Please refer to the original repository for licensing terms.
+**Note**: The copyright of `Whisper.dll` belongs to Const-me. This wrapper is provided for convenience. It is the unchanged file from his [release 1.12.0](https://github.com/Const-me/Whisper/releases/tag/1.12.0), under the [Mozilla Public License 2.0](src/main/resources/native/Whisper.dll.LICENSE.txt). Its source code is at [github.com/Const-me/Whisper](https://github.com/Const-me/Whisper/tree/1.12.0).
 
 ## License
 
-This wrapper code is provided as-is for personal and educational use. Refer to upstream projects for their respective licenses.
+This wrapper code is provided as-is for personal and educational use. `Whisper.dll` is not part of that: it is under the Mozilla Public License 2.0, see [its licence](src/main/resources/native/Whisper.dll.LICENSE.txt). Refer to the other upstream projects for their respective licenses.
