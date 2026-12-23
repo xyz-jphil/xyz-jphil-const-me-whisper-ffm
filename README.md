@@ -1,6 +1,6 @@
 # Java FFI Wrapper for Const-me Whisper
 
-> **There is a successor: [d3dwhisper](https://github.com/littlejlib/d3dwhisper)** ([download](https://github.com/littlejlib/d3dwhisper/releases/latest)).
+> **There is a successor: [d3dwhisper](https://github.com/speechfx/d3dwhisper)** ([download](https://github.com/speechfx/d3dwhisper/releases/latest)).
 >
 > It needs no `Whisper.dll`. All of it is written in Java (with [j2llvm](https://github.com/j2native/j2llvm) and [j2asm](https://github.com/j2native/j2asm)) and HLSL shaders. It is one exe of 0.36 MB, or a library for JVM programs. It reads NVIDIA's Parakeet models as well as Whisper models, and Parakeet also runs on the processor, without a graphics card.
 >
